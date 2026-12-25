@@ -17,3 +17,5 @@ First year software engineering student at CADT in Phnom Penh. Still learning th
 
 ## Contact
 github.com/notnoahh99
+sovanoudom110@gmail.com
+
