@@ -1,4 +1,4 @@
-# Noah's Digital Literacy & AI Portfolio
+# OUDOM's Digital Literacy & AI Portfolio
 
 ## About me
 First year software engineering student at CADT in Phnom Penh. Still learning the basics and trying not to break stuff.
@@ -13,5 +13,4 @@ First year software engineering student at CADT in Phnom Penh. Still learning th
 - Gemini (used for a rough draft, then edited by hand)
 
 ## Contact
-GMAIL:sovanoudom110@gmail.com
-FB:https://www.facebook.com/share/19ohMB1yX8/?mibextid=wwXIfr
+(https://www.linkedin.com/in/thun-samrithsovanoudom-61772b458)
