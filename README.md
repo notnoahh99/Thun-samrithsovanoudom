@@ -13,6 +13,5 @@ First year software engineering student at CADT in Phnom Penh. Still learning th
 - Gemini (used for a rough draft, then edited by hand)
 
 ## Contact
-GITHUB:github.com/notnoahh99
 GMAIL:sovanoudom110@gmail.com
-
+FB:https://www.facebook.com/share/19ohMB1yX8/?mibextid=wwXIfr
